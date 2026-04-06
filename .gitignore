@@ -1,0 +1,13 @@
+# Makefile / local build outputs (rebuild with: make)
+*.exe
+*.out
+*.dSYM/
+*.stackdump
+
+# macOS
+.DS_Store
+
+# Xcode — keep shared project files; omit per-user state
+xcuserdata/
+*.xcuserstate
+**/xcdebugger/
